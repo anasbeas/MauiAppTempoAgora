@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <_PostProcessingItem Include="MauiAppTempoAgora.app/Contents/MacOS/MauiAppTempoAgora">
+      <IsAppExtension>false</IsAppExtension>
+      <BCSymbolMapName>MauiAppTempoAgora.bcsymbolmap</BCSymbolMapName>
+      <NoDSymUtil>true</NoDSymUtil>
+      <dSYMSourcePathExists>false</dSYMSourcePathExists>
+      <NoSymbolStrip>true</NoSymbolStrip>
+      <dSYMInfoPlistRelativePath>MauiAppTempoAgora.app.dSYM\Contents\Info.plist</dSYMInfoPlistRelativePath>
+      <SymbolFile>/Applications/XAMPP/xamppfiles/bin/MauiAppTempoAgora/obj/Debug/net8.0-maccatalyst/maccatalyst-arm64/mtouch-symbols.list</SymbolFile>
+      <DSymName>MauiAppTempoAgora.app.dSYM</DSymName>
+      <SourceProjectPath>/Applications/XAMPP/xamppfiles/bin/MauiAppTempoAgora</SourceProjectPath>
+      <IsXPCService></IsXPCService>
+    </_PostProcessingItem>
+  </ItemGroup>
+</Project>

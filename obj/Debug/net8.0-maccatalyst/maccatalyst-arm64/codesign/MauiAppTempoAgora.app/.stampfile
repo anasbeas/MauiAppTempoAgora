@@ -1,0 +1,1 @@
+-v --force --timestamp=none --sign - --entitlements /Applications/XAMPP/xamppfiles/bin/MauiAppTempoAgora/obj/Debug/net8.0-maccatalyst/maccatalyst-arm64/Entitlements.xcent /Applications/XAMPP/xamppfiles/bin/MauiAppTempoAgora/bin/Debug/net8.0-maccatalyst/maccatalyst-arm64/MauiAppTempoAgora.app
